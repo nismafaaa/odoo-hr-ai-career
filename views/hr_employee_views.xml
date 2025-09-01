@@ -1,0 +1,23 @@
+<odoo>
+  <record id="view_employee_form_ai" model="ir.ui.view">
+    <field name="name">hr.employee.form.ai</field>
+    <field name="model">hr.employee</field>
+    <field name="inherit_id" ref="hr.view_employee_form"/>
+    <field name="arch" type="xml">
+      
+      <!-- Tambah tab baru di employee form -->
+      <notebook position="inside">
+        <page string="AI Recommendation">
+          <group>
+            <field name="ai_career_suggestion" readonly="1"/>
+            <button name="action_get_career_suggestion"
+                    type="object"
+                    string="Get Career Recommendation"
+                    class="btn-primary"/>
+          </group>
+        </page>
+      </notebook>
+
+    </field>
+  </record>
+</odoo>
